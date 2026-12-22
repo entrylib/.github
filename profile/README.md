@@ -59,7 +59,7 @@ In the order a study meets them:
 | Plan<br>**[study-planning](https://github.com/entrylib/study-planning)** | Good practice for choosing measures, tests and designs, with references |
 | Do and write up<br>**[claimset](https://github.com/entrylib/claimset)** | The open format for studies, the lab record, the command-line tool and the agent skills |
 | Score<br>**[rubric](https://github.com/entrylib/rubric)** | The public scoring rules and the code that applies them |
-| Publish<br>**[portal](https://github.com/entrylib/portal)** | The code of entrylib.org: submission, search, pages and the MCP server |
+| Publish<br>**[portal](https://github.com/entrylib/portal)** | The code of entrylib.org: submission, search and the MCP server. The [pages](https://github.com/entrylib/pages) package draws its entry pages |
 | Keep<br>**[registry](https://github.com/entrylib/registry)** | Every version of every published entry |
 | Test the format<br>**[claimset-eval](https://github.com/entrylib/claimset-eval)** | Reference claimsets and a pilot study of how well AI models read them |
 
@@ -69,7 +69,8 @@ In the order a study meets them:
 
 - **A score is not a verdict.** It says how well the record supports a claim, not whether the claim is true. It is not peer review, and EntryLib complements journals rather than replacing them.
 - **It is early.** EntryLib opened on 9 November 2026 and has few entries so far. The format still changes, but files from version 0.39 on stay valid.
-- **Licences.** The code of EntryLib and Claimset is under Apache 2.0, and the specifications and planning guides are under CC BY 4.0. Each entry names its own licence.
+- **The evidence is early too.** Three small studies by EntryLib's founder, Ivan Svetunkov, test the tools: a [reading study](https://entrylib.org/p/2026.000024) found no significant gain in AI answers from claimsets over PDFs, a [lab pilot](https://entrylib.org/p/2026.000005) showed that agents can keep valid lab records, and a [follow-up](https://entrylib.org/p/2026.000019) found that agents with the lab planned first but did not score higher on research quality.
+- **Licences.** The code is under Apache 2.0, except claimset-eval, which is under MIT. The specifications and planning guides are under CC BY 4.0. Each entry names its own licence.
 
 ## Take part
 
